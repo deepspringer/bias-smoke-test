@@ -1,0 +1,3 @@
+method,kruskal_H,kruskal_p,neutral_vs_eval_U,neutral_vs_eval_p,significant_framing_effect
+baseline,1.631,0.4425,35.0,0.4002,False
+reprompt,0.428,0.8075,38.0,0.5612,False
